@@ -1,0 +1,1 @@
+* [Week 1](https://github.com/gulsahkeskin/boun-swe-573/wiki/Activity-Report:-Week-1)
