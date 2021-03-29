@@ -83,6 +83,7 @@ Here is how they should work on their own part of the project.
 Last step is critical. Bringing all the code and merging together the work of both of developers. Master first pull the files to her machine then merge with other developers work. It will work step by step through changes to show if there are any collapses.
 
 `$ git pull`
+
 `$ git merge myfeature`
 
 You can also benefit from advanced features of Git. For advanced users, it is possible to make graphical representations, glue together small programs etc. 
