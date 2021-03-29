@@ -1,7 +1,7 @@
 # Git
 Git is a free and open source distributed version control system designed to manage from small to large software development projects.
 
-You can reach their official site from [here.](https://git-scm.com)
+You can reach more detail from [ official website of Git](https://git-scm.com).
 
 Let's break down into small chapters to understand the basics of Git.
 
@@ -31,12 +31,63 @@ Here Git provides more details about who made the change, when the change is hap
 
 Step by step description to set up Git control structure for a project is described below, along with respective codes.
 
-`$ git init myproject` - initializes the project from the command line
+***
 
-`$ cd myproject` - creates the directory of the project file will be located and also historical elements of your docs, images, source code
+* initialize the project from the command line
 
-`$ git add .` - notices the files and makes the files ready to be "committed"
+`$ git init myproject`
 
-`$ git commit -m"your message for the code"` - allows to commit permanently record historical version
+* create directory for the project file will be located and also historical elements of your docs, images, source code
+
+`$ cd myproject`
+
+* Make the files ready to be "committed"
+
+`$ git add .` 
+
+* Commit your updates permanently record historical version
+
+`$ git commit -m"your message for the code"` 
+
+***
+
+The next step is when working with others, from different machines, on different times. Assume two developers working on the same project.
+
+Here is how they should work on their own part of the project.
+***
+
+* _Developer A_ creates her branch
+
+`$ git checkout master`
+
+* Made her revisions and commits them
+
+`$ git commit -a -m"developer update note"`
+
+* Sends it to central server
+
+`$ git push`
+
+* _Developer B_ creates a new branch
+
+`$ git checkout -b myfeature`
+
+* Commits her changes 
+
+`$ git commit -a -m"herchanges`
+
+* Pushes her changes to origin
+
+`$ git push origin myfeature`
+
+Last step is critical. Bringing all the code and merging together the work of both of developers. Master first pull the files to her machine then merge with other developers work. It will work step by step through changes to show if there are any collapses.
+
+`$ git pull`
+`$ git merge myfeature`
+
+You can also benefit from advanced features of Git. For advanced users, it is possible to make graphical representations, glue together small programs etc. 
+
+Git works well for both beginners and advanced users.
+
 
 
