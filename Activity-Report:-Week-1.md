@@ -8,6 +8,7 @@
 Task | Type of work | Duration(hr)
 ---- | ------------ | -------- | 
 Study Git | Research | 4
-Explore wikidata and APIs | Research | 1
+Explore wikidata and APIs | Research | 2
+Create project repository | Github | 1
 
 
