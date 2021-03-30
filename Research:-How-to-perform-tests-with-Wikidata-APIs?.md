@@ -18,7 +18,7 @@ Let's make an exemplary step-by-step query request from Wikidata's query service
 
 It is also possible to write your own queries from Wikidata's query service.
 
-```
+```sql
 SELECT ?person ?personLabel
 
 WHERE {
