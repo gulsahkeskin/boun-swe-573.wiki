@@ -3,5 +3,5 @@
 Task | Type of work | Duration(hr)
 ---- | ------------ | -------- | 
 Git harnessing | Github | 0.5
-xxxx | xxx | x
-xxxx | xxx | x
+Project overview | Project | 4
+Collect customer feedback | Requirements | 0.5
