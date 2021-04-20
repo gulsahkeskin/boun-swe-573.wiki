@@ -4,8 +4,8 @@
 Issue | Task | Type of work | Duration(hr)
 ----- | ---- | ------------ | -------- | 
 [#9](https://github.com/gulsahkeskin/boun-swe-573/issues/9) | Create SRS v1.0 and document it on Wiki| Documentation | 3
-[#10](https://github.com/gulsahkeskin/boun-swe-573/issues/10) | Mock-up screen update| Design | to be updated
-[#11](https://github.com/gulsahkeskin/boun-swe-573/issues/11) | Preparation of project plan | Documentation | to be updated
+[#10](https://github.com/gulsahkeskin/boun-swe-573/issues/10) | Mock-up screen update| Design | 2
+[#11](https://github.com/gulsahkeskin/boun-swe-573/issues/11) | Preparation of project plan | Documentation | 1
 
 ***
 
