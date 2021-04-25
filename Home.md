@@ -7,5 +7,5 @@ This is where you can find project documentation and researches for the course.
 * Researches
   * [Git](https://github.com/gulsahkeskin/boun-swe-573/wiki/Research:-Git)
   * [Wikidata](https://github.com/gulsahkeskin/boun-swe-573/wiki/Research:-How-to-perform-tests-with-Wikidata-APIs%3F)
-  * [Entrez Programming Utilities](https://github.com/gulsahkeskin/boun-swe-573/wiki/5.-Research:-Entrez)
+  * [Entrez Programming Utilities](https://github.com/gulsahkeskin/boun-swe-573/wiki/05.-Research:-Entrez)
   * [W3C Activity Stream 2.0](https://github.com/gulsahkeskin/boun-swe-573/wiki/4.-Research:-Activity-Stream-2.0)
