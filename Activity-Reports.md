@@ -1,3 +1,15 @@
+## Week 5
+### April 20 - 27th
+
+Issue | Task | Type of work | Duration(hr)
+----- | ---- | ------------ | -------- | 
+[#11](https://github.com/gulsahkeskin/boun-swe-573/issues/11) | Preparation of project plan | Documentation | 1
+[#12](https://github.com/gulsahkeskin/boun-swe-573/issues/12) | Design and draw use case, class and sequence diagram| Design | TBA
+[#13](https://github.com/gulsahkeskin/boun-swe-573/issues/13) | Think about test cases and try to define them| Test| TBA
+[]() | Make a literature review about full-text search | Research| TBA
+[]() | Define what information can be reached with Entrez API and how | Research| TBA
+***
+
 ## Week 4
 ### April 13 - 20th
 
