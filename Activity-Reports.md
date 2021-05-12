@@ -1,3 +1,35 @@
+## Week 8
+### May 11 - 18th    
+:sunflower:_Spring Break_:sunflower:
+
+Issue | Task | Type of work | Duration(hr)
+----- | ---- | ------------ | -------- | 
+[#11](https://github.com/gulsahkeskin/boun-swe-573/issues/11) | Review & update project plan | Documentation | 1
+[#14](https://github.com/gulsahkeskin/boun-swe-573/issues/14) | Create signup, login, logout functionalities  | Implementation | 3
+[#15](https://github.com/gulsahkeskin/boun-swe-573/issues/15) | Design article model with its main components: title, author, abstract and keyword information  | Implementation | TBA
+[]() | Login authentication | **Milestone** | 0
+
+***
+
+## Week 7
+### May 4 - 11th
+
+Issue | Task | Type of work | Duration(hr)
+----- | ---- | ------------ | -------- | 
+[#11](https://github.com/gulsahkeskin/boun-swe-573/issues/11) | Review & update project plan | Documentation | 1
+[]() | Setup project development environment | Milestone | 0
+***
+
+
+## Week 6
+### April 27 - May 4th
+
+Issue | Task | Type of work | Duration(hr)
+----- | ---- | ------------ | -------- | 
+[#11](https://github.com/gulsahkeskin/boun-swe-573/issues/11) | Review & update project plan | Documentation | 1
+[#12](https://github.com/gulsahkeskin/boun-swe-573/issues/12) | Update use case, class and sequence diagram| Design | 3
+***
+
 ## Week 5
 ### April 20 - 27th
 
