@@ -1,12 +1,18 @@
-## Week 9
-### May 18 - 25th    
+## Week 10
+### May 25 - June 1th    
 
 Issue | Task | Type of work | Duration(hr)
 ----- | ---- | ------------ | -------- | 
-[#19](https://github.com/gulsahkeskin/boun-swe-573/issues/19) | Complete database population | Implementation | -
-[#14](https://github.com/gulsahkeskin/boun-swe-573/issues/14) | Dockerize the project  | Deployment | -
-[]() |   | Implementation | 3 days
-[]() |  | **Milestone** | 4
+[#31](https://github.com/gulsahkeskin/boun-swe-573/issues/19) | Database population error | Implementation | 4
+[#28](https://github.com/gulsahkeskin/boun-swe-573/issues/19) | Wikidata API request and extract informations: label, description, subclass, symptoms and signs, treatments | Implementation | 5
+
+***
+## Week 9
+### May 18 - 25th  
+Issue | Task | Type of work | Duration(hr)
+----- | ---- | ------------ | -------- | 
+[#19](https://github.com/gulsahkeskin/boun-swe-573/issues/19) | Complete database population | Implementation | 3
+[#14](https://github.com/gulsahkeskin/boun-swe-573/issues/14) | Dockerize the project  | Deployment | 4
 
 ***
 
