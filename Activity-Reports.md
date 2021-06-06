@@ -1,3 +1,14 @@
+## Week 11
+### June 1 - 7th 
+
+Issue | Task | Type of work | Duration(hr)
+----- | ---- | ------------ | -------- | 
+[](https://github.com/gulsahkeskin/boun-swe-573/issues) | Database change | Implementation | 2
+[#21](https://github.com/gulsahkeskin/boun-swe-573/issues/21) | Search functionality | Implementation | 5
+[#22](https://github.com/gulsahkeskin/boun-swe-573/issues/22) | Article search results view | Implementation | na
+[#32](https://github.com/gulsahkeskin/boun-swe-573/issues/32) | Article details view | Implementation | na
+***
+
 ## Week 10
 ### May 25 - June 1th    
 
