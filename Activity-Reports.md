@@ -1,3 +1,13 @@
+## Week 12
+### June 7 - 14th 
+
+Issue | Task | Type of work | Duration(hr)
+----- | ---- | ------------ | -------- | 
+[](https://github.com/gulsahkeskin/boun-swe-573/issues/) | DOI added to articles | Implementation | 5
+[](https://github.com/gulsahkeskin/boun-swe-573/issues/) | Author object error | Bug | 5
+[](https://github.com/gulsahkeskin/boun-swe-573/issues/) | Keyword object error | Bug | 2
+***
+
 ## Week 11
 ### June 1 - 7th 
 
