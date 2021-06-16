@@ -1,5 +1,5 @@
 ## Week 13
-### June 7 - 14th 
+### June 14 - 22th 
 
 Issue | Task | Type of work | Duration(hr)
 ----- | ---- | ------------ | -------- | 
