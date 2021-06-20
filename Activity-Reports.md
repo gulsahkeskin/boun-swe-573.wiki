@@ -4,9 +4,9 @@
 Issue | Task | Type of work | Duration(hr)
 ----- | ---- | ------------ | -------- | 
 [#35](https://github.com/gulsahkeskin/boun-swe-573/issues/35) | Tag creation | Implementation | na
-[#13](https://github.com/gulsahkeskin/boun-swe-573/issues/13) | Prepare Test report | Test | na
-[#20](https://github.com/gulsahkeskin/boun-swe-573/issues/20) | Dockerize app with new database | Deployment | na
-[#13](https://github.com/gulsahkeskin/boun-swe-573/issues/36) | Deploy project | Deployment | na
+[#13](https://github.com/gulsahkeskin/boun-swe-573/issues/13) | Prepare Test report | Test | 2
+[#20](https://github.com/gulsahkeskin/boun-swe-573/issues/20) | Dockerize app with new database | Deployment | 2
+[#13](https://github.com/gulsahkeskin/boun-swe-573/issues/36) | Deploy project | Deployment | 7
 [#37](https://github.com/gulsahkeskin/boun-swe-573/issues/37) | Prepare project report | Report | na
 ***
 
